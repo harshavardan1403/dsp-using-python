@@ -103,4 +103,4 @@ Long-term direction: photonic signal processing, DSP for neuromorphic computing.
 ## License
 
 MIT License. All simulation scripts are free to use, adapt, and redistribute with attribution.  
-See [LICENSE](./LICENSE) for full terms.
+See [LICENSE](/LICENSE) for full terms.
