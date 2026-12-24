@@ -1,4 +1,4 @@
-# DSP using Python Portfolio
+# DSP using Python - Portfolio
 
 **Python simulations of digital signal processing components, built ground-up from sampling to receiver chains.**
 
