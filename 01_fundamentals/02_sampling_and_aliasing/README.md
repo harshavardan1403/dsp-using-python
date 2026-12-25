@@ -1,4 +1,4 @@
-# Miniproject 01: Sampling and Aliasing
+# Miniproject 02: Sampling and Aliasing
 
 **Folder**: `01_fundamentals/02_sampling_and_aliasing`  
 **Simulator**: Python
